@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Perú Viajes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"> Perú Viajes</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="seccion-pagina">
+        <div class="container text-center">
+            <h1 class="display-4 titulo-pagina">Contáctanos</h1>
+            <p class="lead">¡Estamos listos para ayudarte a planear tu próximo viaje!</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-md-6 mb-5">
+                <h2 class="mb-4"> Envíanos un mensaje</h2>
+                <form action="#" method="post" class="formulario-contacto">
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">Nombre completo:</label>
+                        <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">Correo electrónico:</label>
+                        <input type="email" class="form-control" id="correo" name="correo" placeholder="tu@correo.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="destino" class="form-label">Destino de interés:</label>
+                        <select class="form-select" id="destino" name="destino">
+                            <option value="">-- Selecciona un destino --</option>
+                            <option value="machu-picchu">Machu Picchu</option>
+                            <option value="lima">Ciudad de Lima</option>
+                            <option value="cusco">Ciudad de Cusco</option>
+                            <option value="arequipa">Arequipa</option>
+                            <option value="ica">Ica / Huacachina</option>
+                            <option value="selva">Selva Amazónica</option>
+                            <option value="otro">Otro / Aún no decido</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">Tu mensaje:</label>
+                        <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tu viaje ideal..."></textarea>
+                    </div>
+
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="terminos" required>
+                        <label class="form-check-label" for="terminos">Acepto los términos y condiciones</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Enviar mensaje </button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <h2 class="mb-4"> Información de contacto</h2>
+
+                <table class="table table-striped table-bordered tabla-info mb-5">
+                    <thead class="table-dark">
+                        <tr>
+                            <th colspan="2">Horarios de Atención</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lunes a Viernes</td>
+                            <td>9:00 a.m. - 6:00 p.m.</td>
+                        </tr>
+                        <tr>
+                            <td>Sábados</td>
+                            <td>9:00 a.m. - 1:00 p.m.</td>
+                        </tr>
+                        <tr>
+                            <td>Domingos</td>
+                            <td>Cerrado</td>
+                        </tr>
+                        <tr>
+                            <td>Teléfono / WhatsApp</td>
+                            <td>+51 987 654 321</td>
+                        </tr>
+                        <tr>
+                            <td>Correo</td>
+                            <td>contacto@peruviajes.pe</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Mapa -->
+                <h3 class="mb-3"> Ubícanos</h3>
+                <div class="mapa-ubicacion mb-4">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.7398584372436!2d-77.04497902470904!3d-12.046373991448873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c90b4d03971f%3A0x6f131de69d0a481c!2sPlaza%20de%20Armas%20de%20Lima!5e0!3m2!1ses!2spe!4v1701460000000!5m2!1ses!2spe" 
+                        width="100%" 
+                        height="300" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+
+                <div class="alert alert-success" role="alert">
+                 ¡Contáctanos y arma tu paquete personalizado! Tenemos descuentos para grupos y reservas anticipadas.
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>© 2026 Perú Mágico Viajes. Todos los derechos reservados.</p>
+            <p> Lima, Perú | +51 987 654 321 | contacto@peruviajes.pe</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

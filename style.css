@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    padding-top: 56px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: #156837;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.seccion-pagina {
+    background: linear-gradient(135deg, #5eca94 0%, #56d395 100%);
+    color: white;
+    padding: 80px 20px 40px;
+    text-align: center;
+}
+
+.titulo-pagina {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.titulo-seccion {
+    color: #43925a;
+    margin-bottom: 20px;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption h1 {
+    font-size: 3rem;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+}
+
+.tarjeta-efecto {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, opacity 0.4s ease;
+    overflow: hidden;
+}
+
+.tarjeta-efecto:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    opacity: 0.95;
+}
+
+.tarjeta-efecto img {
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.tarjeta-efecto:hover img {
+    transform: scale(1.1);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #5eca94 0%, #56d395 100%);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5eca94 0%, #56d395 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 102, 204, 0.4);
+}
+
+.lista-razones {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-razones li {
+    padding: 10px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #eee;
+    transition: padding-left 0.3s ease;
+}
+
+.lista-razones li:hover {
+    padding-left: 10px;
+    color: #0066cc;
+}
+
+ol li {
+    margin: 10px 0;
+}
+
+.tabla-info {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.tabla-info th {
+    border: none;
+}
+
+.tabla-info td {
+    vertical-align: middle;
+}
+
+.formulario-contacto {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.form-control, .form-select {
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #0066cc;
+    box-shadow: 0 0 0 0.2rem rgba(0, 102, 204, 0.25);
+}
+
+.mapa-ubicacion iframe {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #212529;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #00bfff;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+@keyframes desplazarArriba {
+    0% {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulsoResaltado {
+    0% {
+        box-shadow: 0 0 0 0 rgba(6, 56, 19, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 15px rgba(0, 102, 204, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 102, 204, 0);
+    }
+}
+ 
+.animacion-texto {
+    animation: desplazarArriba 1.5s ease-out forwards;
+}
+
+.animacion-pulso {
+    animation: pulsoResaltado 2s infinite;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+    .carousel-caption h1 {
+        font-size: 2rem;
+    }
+    .seccion-pagina {
+        padding: 60px 15px 30px;
+    }
+}
